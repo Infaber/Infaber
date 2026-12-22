@@ -8,9 +8,9 @@ Nine infrared sensors measure where the line is relative to the car. A [PID cont
 
 [Run the steering example](https://github.com/Infaber/LineFollowerCar#a-repeatable-steering-check) to see how the motors respond to four simulated sensor readings and a stop command, without connecting an ESP32.
 
-## [Driving Simulator](https://github.com/Infaber/Driving-Simulator) · C++20 and Bullet Physics
+## [Driving Simulator](https://github.com/Infaber/bil_simulator) · C++20 and Bullet Physics
 
-How far ahead should a simulated car look when steering into a bend? My [Pure Pursuit controller](https://github.com/Infaber/Driving-Simulator/blob/main/src/game/LineFollowerMode.cpp) varies that distance with speed. [Try the standalone example](https://github.com/Infaber/Driving-Simulator#try-the-steering-calculation) or explore the [simulated lidar and distance sensors](https://github.com/Infaber/Driving-Simulator/blob/main/src/game/sensors/Sensors.cpp).
+How far ahead should a simulated car look when steering into a bend? My [Pure Pursuit controller](https://github.com/Infaber/bil_simulator/blob/main/src/game/LineFollowerMode.cpp) varies that distance with speed. [Browse the development history](https://github.com/Infaber/bil_simulator/commits/main/) or explore the [simulated lidar and distance sensors](https://github.com/Infaber/bil_simulator/blob/main/src/game/sensors/Sensors.cpp).
 
 ## [VINA Showcase](https://github.com/Infaber/VINA-Showcase) · Python and home automation
 
