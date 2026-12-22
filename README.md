@@ -1,12 +1,16 @@
 # Youssef Tatou
 
-I work on embedded control systems, voice interfaces and web development. Here are three public projects with examples you can run or inspect.
+I work on embedded control systems, voice interfaces and web development. Here are four public projects with examples you can run or inspect.
 
 ## [LineFollowerCar](https://github.com/Infaber/LineFollowerCar) · C++ and ESP32
 
 Nine infrared sensors measure where the line is relative to the car. A [PID controller](https://github.com/Infaber/LineFollowerCar/blob/main/src/PID.cpp) turns that offset into a steering correction. The [motor controller](https://github.com/Infaber/LineFollowerCar/blob/main/src/MotorController.cpp) then adjusts the two wheels independently.
 
 [Run the steering example](https://github.com/Infaber/LineFollowerCar#a-repeatable-steering-check) to see how the motors respond to four simulated sensor readings and a stop command, without connecting an ESP32.
+
+## [VINA Showcase](https://github.com/Infaber/VINA-Showcase) · Python and home automation
+
+What happens when a lamp stops responding mid-conversation? [Replay the example](https://github.com/Infaber/VINA-Showcase#run-the-demo) or inspect [six tests](https://github.com/Infaber/VINA-Showcase/blob/main/test_demo.py) covering follow-up commands, brightness limits and recovery. The demo runs offline with a simulated lamp.
 
 ## [Ariana](https://github.com/Infaber/Assistant) · Python and home automation
 
